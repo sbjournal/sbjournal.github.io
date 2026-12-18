@@ -1,2 +1,2 @@
 # sbjourjnal.github.io
-musings
+hello world.
